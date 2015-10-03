@@ -9,7 +9,7 @@
 
 ## Signals
 
-* [message(`Dictionary` `message`)](#message)
+* [message(`Dictionary` `message`)](#messagedictionary-message)
 
 ### connect_to(`String` `host`, `int` `port`)
 
@@ -22,3 +22,7 @@ Puts `message` in the message queue to be processed later.
 ### stop()
 
 Disconnects from the server (any pending messages are lost).
+
+### message(`Dictionary` `message`)
+
+Fired when a new message arrives from the server.
