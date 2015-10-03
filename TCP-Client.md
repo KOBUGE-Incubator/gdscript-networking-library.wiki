@@ -1,15 +1,16 @@
-#TCP/Client
 *Implemented in `res://lib/tcp/client.gd`*
 
-## Methods
+## Methods Index
 
 * [connect_to(`String` `host`, `int` `port`)](#connect_tostring-host-int-port)
 * [send(`Dictionary` `message`)](#senddictionary-message)
 * [stop()](#stop)
 
-## Signals
+## Signals Index
 
 * [message(`Dictionary` `message`)](#messagedictionary-message)
+
+## Methods
 
 ### connect_to(`String` `host`, `int` `port`)
 
@@ -22,6 +23,8 @@ Puts `message` in the message queue to be processed later.
 ### stop()
 
 Disconnects from the server (any pending messages are lost).
+
+## Signals
 
 ### message(`Dictionary` `message`)
 
